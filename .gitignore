@@ -1,0 +1,12 @@
+# Vivado 빌드/시뮬레이션 부산물 (다시 생성 가능)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.dcp

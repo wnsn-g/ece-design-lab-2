@@ -1,0 +1,8 @@
+set_property PACKAGE_PIN B6 [get_ports clk]
+set_property PACKAGE_PIN K4 [get_ports reset]
+set_property PACKAGE_PIN L4 [get_ports clk1]
+set_property PACKAGE_PIN M4 [get_ports clk2]
+set_property PACKAGE_PIN M2 [get_ports clk4]
+set_property PACKAGE_PIN N7 [get_ports clk8]
+set_property IOSTANDARD LVCMOS33 [get_ports *]
+create_clock -period 10.000 [get_ports clk]
